@@ -148,7 +148,7 @@ Oracle Support should show a "Settings" tab something like this:
 
 Select your compartment. 
 
-* We use: "joelparkerhenderson (root) / ManagedCompartment for PaaS"
+
 
 * A compartment is a collection of related resources that can be accessed only by certain groups that have been given permission by an administrator in your organization. Learn more about compartments with our Setting up your tenancy guide.
 
@@ -167,9 +167,6 @@ When the process completes:
 * You should receive a confirmation email such as: "A new Autonomous Database for Transaction Processing was just provisioned in your tenancy. It is called DB91532 and was successfully provisioned in the us-ashburn-1 data center with 1 OCPU and 1 TB of usable database storage. You can log in using the database admin username/password you entered during database provisioning."
 
 
-### Autonomous databases (screenshot)
-
-<img loading="lazy" src="assets/images/screenshots/autonomous-databases.png" alt="Screenshots / autonomous databases">
 
 
 ### Autonomous database details (screenshot)
@@ -177,9 +174,6 @@ When the process completes:
 <img loading="lazy" src="assets/images/screenshots/autonomous-database-details.png" alt="Screenshots / autonomous database details">
 
 
-### APEX instance details (screenshot)
-
-<img loading="lazy" src="assets/images/screenshots/apex-instance-details.png" alt="Screenshots / APEX instance details">
 
 
 ### APEX setup: Welcome to APEX (screenshot)
